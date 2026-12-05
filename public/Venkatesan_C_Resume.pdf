@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2632 >>
+stream
+BT
+/F2 18 Tf 1 0 0 1 50 755 Tm (VENKATESAN C) Tj
+/F1 11 Tf 1 0 0 1 50 732 Tm (Full-Stack & Creative Developer | Development) Tj
+/F1 9.5 Tf 1 0 0 1 50 716 Tm (Chennai, India  |  venkatesanchandran132@gmail.com  |  github.com/venkatesan-c) Tj
+/F2 12 Tf 1 0 0 1 50 688.5 Tm (SUMMARY) Tj
+/F1 10 Tf 1 0 0 1 50 671.5 Tm (Software engineer specializing in React.js, TypeScript, Tailwind CSS, Framer Motion, Three.js,) Tj
+/F1 10 Tf 1 0 0 1 50 656.5 Tm (and Node.js backend systems. Passionate about building high-performance web applications,) Tj
+/F1 10 Tf 1 0 0 1 50 641.5 Tm (3D e-commerce interfaces, and accessible design systems.) Tj
+/F2 12 Tf 1 0 0 1 50 613.5 Tm (EXPERIENCE) Tj
+/F2 10.5 Tf 1 0 0 1 50 596.5 Tm (Senior Frontend & Creative Developer - PrismScale Digital Labs \(Mar 2024 - Present\)) Tj
+/F1 9.5 Tf 1 0 0 1 50 581 Tm (- Architected a modular React + Tailwind design system across 6 storefronts \(-42% UI delivery time\).) Tj
+/F1 9.5 Tf 1 0 0 1 50 566.5 Tm (- Built WebGL/3D product customizer lifting session engagement 2.4x and checkout conversion +31%.) Tj
+/F1 9.5 Tf 1 0 0 1 50 552 Tm (- Improved Core Web Vitals \(LCP < 1.3s\) and mentored 4 junior frontend engineers.) Tj
+/F2 10.5 Tf 1 0 0 1 50 526.5 Tm (Full-Stack Software Engineer - Veridian Cloud Systems \(Jul 2022 - Feb 2024\)) Tj
+/F1 9.5 Tf 1 0 0 1 50 511 Tm (- Engineered real-time React + WebSocket telemetry dashboards handling 35k+ concurrent events.) Tj
+/F1 9.5 Tf 1 0 0 1 50 496.5 Tm (- Designed PostgreSQL + Redis caching reducing p95 API latency from 480ms to 85ms.) Tj
+/F1 9.5 Tf 1 0 0 1 50 482 Tm (- Introduced Playwright E2E test suites, cutting production regressions by 55%.) Tj
+/F2 10.5 Tf 1 0 0 1 50 456.5 Tm (UI/UX & Frontend Engineering Intern - CraftLoop Studio \(Jan 2022 - Jun 2022\)) Tj
+/F1 9.5 Tf 1 0 0 1 50 441 Tm (- Delivered 18+ responsive SaaS onboarding flows with pixel-accurate Figma parity.) Tj
+/F2 12 Tf 1 0 0 1 50 413.5 Tm (SKILLS) Tj
+/F1 9.5 Tf 1 0 0 1 50 396.5 Tm (Frontend & Mobile: React.js, Next.js, React Native, Flutter, Tailwind CSS, Framer Motion, Three.js) Tj
+/F1 9.5 Tf 1 0 0 1 50 382 Tm (Backend & DB: Node.js, Express, FastAPI, REST/GraphQL, PostgreSQL, MongoDB, Redis) Tj
+/F1 9.5 Tf 1 0 0 1 50 367.5 Tm (Languages & Tools: JavaScript, TypeScript, Dart, Python, SQL, Git, Debugging & Bug Fixing, Docker, AWS) Tj
+/F2 12 Tf 1 0 0 1 50 340 Tm (EDUCATION & CERTIFICATIONS) Tj
+/F1 9.5 Tf 1 0 0 1 50 323 Tm (B.E. Computer Science & Engineering - Anna University \(2018 - 2022\) | 8.9 CGPA) Tj
+/F1 9.5 Tf 1 0 0 1 50 308.5 Tm (Certifications: Meta Front-End Specialization, AWS Cloud Practitioner, Google UX Design) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002935 00000 n 
+0000003005 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3080
+%%EOF
